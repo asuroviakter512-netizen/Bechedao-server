@@ -99,9 +99,9 @@ const startServer = async () => {
 
     console.log("MongoDB connection completed. Starting HTTP server...");
 
-    const server = app.listen(PORT, "127.0.0.1", () => {
+    const server = app.listen(PORT, "0.0.0.0", () => {
       console.log(
-        `Bechedaw server running at http://127.0.0.1:${PORT}`
+        `Bechedaw server running on 0.0.0.0:${PORT}`
       );
     });
 
