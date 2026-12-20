@@ -44,6 +44,7 @@ const PORT = Number(process.env.PORT) || 5000;
 
 const allowedOrigins = [
   "https://deploy-client-surovi.vercel.app",
+  "https://bechedaodeploy-6qkwqr4hd-surovi.vercel.app",
   "http://localhost:3000",
   ...(process.env.FRONTEND_URL || "")
     .split(",")
@@ -61,9 +62,23 @@ const corsOptions: cors.CorsOptions = {
       callback(new Error("Not allowed by CORS"));
     }
   },
+
   credentials: true,
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"],
+
+  methods: [
+    "GET",
+    "POST",
+    "PUT",
+    "PATCH",
+    "DELETE",
+    "OPTIONS",
+  ],
+
+  allowedHeaders: [
+    "Content-Type",
+    "Authorization",
+  ],
+
   optionsSuccessStatus: 204,
 };
 
