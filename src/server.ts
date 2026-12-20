@@ -45,6 +45,7 @@ const PORT = Number(process.env.PORT) || 5000;
 const allowedOrigins = [
   "https://deploy-client-surovi.vercel.app",
   "https://bechedaodeploy-6qkwqr4hd-surovi.vercel.app",
+  "https://bechedao5-q8vgkicwq-surovi.vercel.app",
   "http://localhost:3000",
   ...(process.env.FRONTEND_URL || "")
     .split(",")
